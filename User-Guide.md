@@ -1,4 +1,5 @@
 **# Overview**
+
 ComicStack is a full-stack MERN-style application allowsing users to:
 * Catalogue thier comic book collection virtually
 * Upload comic covers images from their phone camera or files
