@@ -12,4 +12,27 @@ ComicStack is split into:
 * Backend: Node.js + Express + MongoAtlas
 * Database: MongoDB collections for comics and quiz questions
 
+
+# **Features**
+
+## Comic Collection
+* Add new comics with:
+> * Title
+> * Issue Number
+> * Publisher
+> * Published Year
+> * Comic Quality (0-5 star star rating)
+> * Cover Image (file upload or phone camera)
+
+* Edit existing comics (image preview included)
+* Delete comics
+* Sort comics by:
+> * Lasted Added (default)
+> * Alphbetical (A-Z)
+> * Star Rating (highest first)
+> * Year Released (oldest first)
+* Real-time search by title
+* Comic cards with cover thumbnails
+
+
  
